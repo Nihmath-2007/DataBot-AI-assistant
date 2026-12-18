@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+openpyxl
+python-dotenv
+anthropic
+google-genai
+ollama
